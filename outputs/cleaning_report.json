@@ -1,0 +1,16 @@
+{
+  "source": "mongo",
+  "mongo_snapshot": "reused existing snapshot",
+  "rows_in": 101230332,
+  "duplicates_removed": 0,
+  "duplicates_note": "none possible: MongoDB _id = row_id is unique",
+  "invalid_removed": 0,
+  "lecture_rows": 1959032,
+  "elapsed_missing": 392506,
+  "elapsed_over_cap": 0,
+  "explanation_missing": 392506,
+  "elapsed_median_ms_used_for_fill": 21000.0,
+  "seconds": 23.3,
+  "answer_rows_out": 99271300,
+  "unknown_question_ids": 0
+}

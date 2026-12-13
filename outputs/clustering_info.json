@@ -1,0 +1,16 @@
+{
+  "k": 3,
+  "chosen_by": "best silhouette for k>=3",
+  "students_clustered": 391028,
+  "min_answers": 10,
+  "features": [
+    "log_answers",
+    "accuracy",
+    "log_sessions",
+    "log_days_span",
+    "log_answers_per_session",
+    "mean_elapsed_sec",
+    "explanation_rate",
+    "log_lectures"
+  ]
+}

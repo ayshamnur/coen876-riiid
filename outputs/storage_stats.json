@@ -1,0 +1,18 @@
+{
+  "documents": 101230332,
+  "data_size_gb": 22.978,
+  "storage_size_gb_on_disk": 2.384,
+  "compression_ratio": 9.64,
+  "index_size_gb": 3.275,
+  "indexes": [
+    "_id_",
+    "user_time",
+    "content"
+  ],
+  "rejected_records": 0,
+  "query_timings": {
+    "history_of_one_student_ms": 1.13,
+    "attempts_on_one_question_ms": 4188.81,
+    "accuracy_of_one_student_ms": 6.61
+  }
+}

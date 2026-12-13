@@ -1,0 +1,3 @@
+label,records_stored,duplicates_skipped,rejected,workers,batch_size,seconds,records_per_sec,finished_at
+test_1pct,942455,0,0,3,5000,3.23,291378.0,2026-12-13T17:43:14+00:00
+full_100pct,101230332,0,0,3,5000,313.76,322633.9,2026-12-13T18:39:30+00:00

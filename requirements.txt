@@ -1,0 +1,12 @@
+# Python 3.10 or 3.11 recommended (PySpark 3.5 supports 3.8-3.12). Java 11 or 17 required for Spark.
+pyspark==3.5.5
+confluent-kafka>=2.4
+pymongo>=4.7
+pandas>=2.0
+pyarrow>=14
+numpy>=1.24
+scikit-learn>=1.3     # only for drawing the ROC curve from a sample of predictions
+psutil>=5.9           # memory measurement in the scalability experiment
+matplotlib>=3.7       # static PNG charts for the written report
+streamlit>=1.48
+plotly>=5.20
